@@ -22,7 +22,7 @@
 @font-face{font-family:FichaSuja;src:url(fichasuja.woff2) format("woff2");font-display:swap}
 :root{--tinta:#1a1310;--creme:#f3e6c4;--ouro:#e3a83c;--vermelho:#9c2f26;--petroleo:#17564d;--letra:"Alegreya Sans","Trebuchet MS",sans-serif;--cartaz:FichaSuja,"Rockwell",serif}
 *{box-sizing:border-box;margin:0}
-html{scroll-behavior:smooth;background:var(--tinta)}
+html{scrollbar-color:#7a4a28 #1a1310;scroll-behavior:smooth;background:var(--tinta)}
 body{font:500 1.19rem/1.45 var(--letra);color:var(--creme);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 ul,ol{list-style:none;padding:0}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
@@ -127,6 +127,7 @@ h2{font-size:clamp(2.3rem,5.4vw,4.3rem);text-align:center;text-wrap:balance}
 /* passo a passo do Windows e o filme */
 dialog{border:0;padding:0;background:none;color:var(--creme);margin:auto;max-width:min(94vw,680px)}
 dialog::backdrop{background:rgba(12,7,5,.82)}
+dialog{scrollbar-width:thin}
 .nota{color:var(--tinta);border:0 solid transparent;border-image:url(img/cx_papel.png) 26 fill/26px;padding:36px clamp(24px,6vw,52px) 34px}
 .nota h2{font-size:clamp(1.9rem,5vw,2.7rem);color:var(--vermelho)}
 .nota ol{counter-reset:p;display:grid;gap:18px;margin:24px 0 26px}
@@ -134,7 +135,7 @@ dialog::backdrop{background:rgba(12,7,5,.82)}
 .nota li::before{content:counter(p);position:absolute;left:0;top:-5px;font:2.3rem/1 var(--cartaz);color:var(--vermelho)}
 .nota .porque{font-size:1.05rem;color:#5d4a34;margin-bottom:22px}
 .nota .fila a:not(.et){color:var(--vermelho);align-self:center}
-#filme{max-width:min(96vw,1280px);width:100%}
+#filme{max-width:min(96vw,1280px,calc((100vh - 130px)*1.7778));width:100%;overflow:hidden;padding-bottom:12px}
 #filme video{width:100%;display:block;background:#1a1310;box-shadow:0 20px 60px #000}
 #filme .et{margin:14px auto 0;display:flex}
 .celular{display:none}
